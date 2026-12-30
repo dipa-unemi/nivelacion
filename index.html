@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard del Curso de Nivelación - UNEMI</title>
+<!-- Diseño: el mismo de los dashboards académicos de la DIPA (css/tablero.css, copiado sin cambios de
+     Dashboard_Academico_Perfil). Lo propio de nivelación está en css/niv.css. -->
+<!-- ?v=: cambiarlo al publicar cambios, para que el navegador no use la copia en caché -->
+<link rel="stylesheet" href="css/tablero.css?v=20261230a">
+<link rel="stylesheet" href="css/niv.css?v=20261230a">
+</head>
+<body>
+
+<header class="appbar">
+  <img class="appbar-logo" src="img/logo-vicerrectorado.png"
+       alt="UNEMI - Vicerrectorado Académico de Formación de Grado">
+  <div class="appbar-titulo">
+    <h1>Curso de Nivelación</h1>
+    <p>Universidad Estatal de Milagro | periodo <span id="per">2S 2026</span></p>
+  </div>
+  <div class="filters">
+    <div class="fld"><label for="fFac">Facultad</label><select id="fFac"></select></div>
+    <div class="fld"><label for="fMod">Modalidad</label><select id="fMod"></select></div>
+    <div class="fld"><label for="fCar">Carrera</label><select id="fCar"></select></div>
+    <div class="fld"><label for="fPer">Periodo</label><select id="fPer"></select></div>
+  </div>
+</header>
+
+<div class="shell">
+  <aside class="side">
+    <nav aria-label="Vistas del dashboard"><ul class="nav" id="nav"></ul></nav>
+  </aside>
+  <main class="main">
+    <div class="body" id="vista"></div>
+  </main>
+</div>
+
+<footer class="sitefooter">
+  <p class="fuente">Fuente: SGA y aula virtual de nivelación UNEMI (Moodle). Corte: <span id="corte">27-12-2026</span>. Confidencialidad: no se publican resultados de grupos con menos de 5 estudiantes.</p>
+  <img src="img/logo-dipa-blanco.png" alt="DIPA - Dirección de Innovación de Procesos Académicos">
+</footer>
+
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script src="data/niv-data.js?v=20261230a"></script>
+<script src="js/app.js?v=20261230a"></script>
+</body>
+</html>
